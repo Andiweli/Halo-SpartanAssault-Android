@@ -8,11 +8,9 @@ Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It
 ![Controls](https://img.shields.io/badge/Controls-Gamepad%20%2F%20Touch-blueviolet)
 ![AI](https://img.shields.io/badge/AI-assisted%20coding-6e7781)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Status](https://img.shields.io/badge/status-in%20development-yellow)
+[![Release](https://img.shields.io/github/v/release/Andiweli/Halo-SpartanAssault-Android?label=release)](https://github.com/Andiweli/Halo-SpartanAssault-Android/releases/latest)
 
-> [!IMPORTANT]
-> **There is no app to download yet.** It runs on real devices, but it is still a test version. The source code is here,
-> see [Building](#building).
+**[Download the latest version](https://github.com/Andiweli/Halo-SpartanAssault-Android/releases/latest)** (APK for Android and OUYA)
 
 > [!IMPORTANT]
 > **You need your own copy of the game.** Nothing here contains game files, and this project does not offer, link to or
@@ -30,7 +28,7 @@ Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It
 
 ## Where it stands
 
-As of 24 December 2026, with a test version:
+As of version 1.0, tested with the builds right before the release:
 
 | Part | State |
 |---|---|
@@ -66,12 +64,11 @@ and tells you.
 
 ## First start
 
-*For later, when there is a version to download.*
-
 1. **Copy your IPA file to the device**, for example to the `Download` folder. On the OUYA, a USB drive is best.
-2. **Start the app.** It looks for the file by itself. If it is not listed, pick it with *Choose a file …*
+2. **Install the APK** from the [latest release](https://github.com/Andiweli/Halo-SpartanAssault-Android/releases/latest).
+3. **Start the app.** It looks for the file by itself. If it is not listed, pick it with *Choose a file …*
    (Android 4.4 and newer).
-3. **Wait for the import.** It takes about a minute on a fast device and longer on older ones. After that the game starts.
+4. **Wait for the import.** It takes about a minute on a fast device and longer on older ones. After that the game starts.
 
 The import happens only once. The IPA is not needed afterwards and can be removed from the device.
 
