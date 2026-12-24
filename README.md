@@ -4,7 +4,7 @@ Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It
 **your own IPA file** and replaces the Apple system functions with Android ones. The game is not emulated and not rebuilt.
 
 ![OS](https://img.shields.io/badge/Android-4.1%2B-green)
-![Architecture](https://img.shields.io/badge/architecture-32%2F64bit-orange)
+![Architecture](https://img.shields.io/badge/architecture-32bit-orange)
 ![Controls](https://img.shields.io/badge/Controls-Gamepad%20%2F%20Touch-blueviolet)
 ![AI](https://img.shields.io/badge/AI-assisted%20coding-6e7781)
 ![License](https://img.shields.io/badge/license-MIT-blue)
