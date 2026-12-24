@@ -1,2 +1,102 @@
-# Halo-SpartanAssault-Android
-Halo Spartan Assault launcher for iOS IPA.
+# Halo: Spartan Assault for Android and OUYA
+
+Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It loads the original game code from
+**your own IPA file** and replaces the Apple system functions with Android ones. The game is not emulated and not rebuilt.
+
+![OS](https://img.shields.io/badge/Android-4.1%2B-green)
+![Architecture](https://img.shields.io/badge/architecture-32%2F64bit-orange)
+![Controls](https://img.shields.io/badge/Controls-Gamepad%20%2F%20Touch-blueviolet)
+![AI](https://img.shields.io/badge/AI-assisted%20coding-6e7781)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Status](https://img.shields.io/badge/status-in%20development-yellow)
+
+> [!IMPORTANT]
+> **There is nothing to download yet.** The app runs on real devices, but it is still a test version. Neither the app nor
+> its source code is in this repository so far.
+
+> [!IMPORTANT]
+> **You need your own copy of the game.** Nothing here contains game files, and this project does not offer, link to or
+> help to find them. Please don't share the files the app makes from your copy.
+
+## Features
+
+- Runs the original iOS game code, 32-bit and 64-bit
+- Made for Android 4.1 and newer, including the **OUYA**
+- One-time import of the game files from your IPA, with the textures converted for the device
+- Controller support in the menus and in the game, with the game's own button symbols
+- The game's own touch controls; it switches to whatever you used last, touch or controller
+- Films with subtitles, which can be skipped
+- Starts straight into the main menu, without a Microsoft account or sign-in
+
+## Where it stands
+
+As of 24 December 2026, with a test version:
+
+| Part | State |
+|---|---|
+| Menus, sound, films | Work on the Retroid Pocket Flip 2; on the OUYA the menus work, sound and films are still to be checked |
+| Import of the IPA | Works on the Retroid Pocket Flip 2, not tested on the OUYA yet |
+| Missions | Start and run; not all 30 are checked yet, and none of them systematically to the end |
+| Controller | Menus, moving, aiming, shooting and the other buttons work |
+| Touch | Works in the menus, not fully tested in combat |
+| 64-bit | The menus run, the missions are not tested yet. It keeps its own saves and can't read those of the 32-bit version |
+| Achievements and leaderboards | Not available, they need Xbox Live |
+
+### Speed
+
+Measured at 720p with the 32-bit version:
+
+| Device | Main menu | Missions |
+|---|---|---|
+| OUYA (Android 4.1.2, Tegra 3) | 60 FPS | 33 to 40 FPS (mission A-2) |
+| Retroid Pocket Flip 2 (Android 13) | 60 FPS | 60 FPS |
+
+Other devices have not been tested yet.
+
+## Requirements
+
+- An ARM device with Android 4.1 or newer and OpenGL ES 2.0
+- About 700 MB of free space for the imported game files, plus room for the IPA itself during the import if it is
+  not on a USB drive
+- A game controller or a touchscreen
+- Your own IPA file of Halo: Spartan Assault, **iOS version 1.1.1**
+
+Other versions of the game don't work. An IPA that is encrypted by the App Store can't be used either; the app checks both
+and tells you.
+
+## First start
+
+*For later, when there is a version to download.*
+
+1. **Copy your IPA file to the device**, for example to the `Download` folder. On the OUYA, a USB drive is best.
+2. **Start the app.** It looks for the file by itself. If it is not listed, pick it with *Choose a file …*
+   (Android 4.4 and newer).
+3. **Wait for the import.** It takes about a minute on a fast device and longer on older ones. After that the game starts.
+
+The import happens only once. The IPA is not needed afterwards and can be removed from the device.
+
+## Controls
+
+| Button | OUYA | In the menus |
+|---|---|---|
+| D-pad | D-pad | Move |
+| A | O | Select |
+| B | A | Back; in the main menu: quit the game |
+| L1, R1 | L1, R1 | Previous, next |
+
+The buttons for the missions are shown in the game itself, in its settings under the controls.
+
+## Legal
+
+This is a non-commercial fan project. It is not affiliated with, endorsed by or sponsored by Microsoft, Xbox Game Studios,
+Halo Studios (formerly 343 Industries) or Vanguard Games.
+
+Halo, Halo: Spartan Assault and Xbox are trademarks of Microsoft. The game, its code, art, music, sound and films belong to
+their owners. All other trademarks belong to their owners as well. They are named here only to say which game and which
+devices this project is about.
+
+## License
+
+The project's own source code: [MIT](LICENSE).
+
+The license does not cover the game, its files, its trademarks or pictures that show Halo artwork, such as the app icons.
