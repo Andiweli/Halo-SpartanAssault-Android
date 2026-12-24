@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">First start: import the game files</string>
+    <string name="import_searching">Looking for the IPA file …</string>
+    <string name="import_found">Choose your IPA file (iOS version 1.1.1):</string>
+    <string name="import_pick">Please choose your IPA file of Halo: Spartan Assault (iOS version 1.1.1).</string>
+    <string name="import_copy">No IPA file found. Please copy your IPA file of Halo: Spartan Assault (iOS version 1.1.1) to the Download folder or to a USB drive.</string>
+    <string name="import_choose">Choose a file …</string>
+    <string name="import_again">Search again</string>
+    <string name="import_running">The game files are being stored and converted for this device. This happens only once and takes a few minutes.</string>
+    <string name="import_error_2">This file is not a valid IPA file.</string>
+    <string name="import_error_3">This IPA file belongs to another app.</string>
+    <string name="import_error_4">This IPA file contains another version. Version 1.1.1 is needed.</string>
+    <string name="import_error_5">This IPA file is encrypted by the App Store and cannot be used.</string>
+    <string name="import_error_6">The file could not be read completely. It may be damaged.</string>
+    <string name="import_error_7">Not enough free space. About 700 MB are needed.</string>
+    <string name="import_error_8">The game files could not be stored.</string>
+    <string name="import_error_9">This file cannot be read directly. Please copy it to the device first.</string>
+</resources>

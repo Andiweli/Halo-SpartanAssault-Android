@@ -1,0 +1,19 @@
+# Build
+.gradle/
+.idea/
+.cxx/
+build/
+*.iml
+local.properties
+# Never in this repository: apps, keys and anything that belongs to the game
+*.apk
+*.aab
+*.jks
+*.keystore
+*.ipa
+*.gfx
+*.fsb
+*.gz
+Game.app/
+Payload/
+savedata.bin

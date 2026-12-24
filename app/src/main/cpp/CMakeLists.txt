@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.22)
+project(hsa C CXX ASM)
+add_library(hsa SHARED main.cpp loader.cpp patches.cpp states.cpp objc.cpp apple.cpp sys.cpp gl.cpp pvrtc.cpp dxt.cpp import.cpp film.cpp audio.cpp arch.S)
+target_compile_options(hsa PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-std=c++17 -fno-exceptions -fno-rtti -Wall -Wno-unused-function -Wno-unused-variable -Wno-unused-lambda-capture -Wno-format-security -O2>)
+if(ANDROID_ABI STREQUAL "armeabi-v7a")
+  # iOS code treats r9 as scratch, Android keeps it: our code never holds anything in r9
+  target_compile_options(hsa PRIVATE -ffixed-r9 -marm)
+endif()
+target_link_options(hsa PRIVATE -Wl,-z,max-page-size=16384 -Wl,--no-undefined)
+target_link_libraries(hsa android log EGL GLESv2 OpenSLES dl m z)

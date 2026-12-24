@@ -11,8 +11,8 @@ Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It
 ![Status](https://img.shields.io/badge/status-in%20development-yellow)
 
 > [!IMPORTANT]
-> **There is nothing to download yet.** The app runs on real devices, but it is still a test version. Neither the app nor
-> its source code is in this repository so far.
+> **There is no app to download yet.** It runs on real devices, but it is still a test version. The source code is here,
+> see [Building](#building).
 
 > [!IMPORTANT]
 > **You need your own copy of the game.** Nothing here contains game files, and this project does not offer, link to or
@@ -23,7 +23,7 @@ Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It
 - Runs the original iOS game code, 32-bit and 64-bit
 - Made for Android 4.1 and newer, including the **OUYA**
 - One-time import of the game files from your IPA, with the textures converted for the device
-- Controller support in the menus and in the game, with the game's own button symbols
+- Controller support in the menus and in the game, with the game's own button symbols; on the OUYA they show **O, U, Y, A**
 - The game's own touch controls; it switches to whatever you used last, touch or controller
 - Films with subtitles, which can be skipped
 - Starts straight into the main menu, without a Microsoft account or sign-in
@@ -34,12 +34,12 @@ As of 24 December 2026, with a test version:
 
 | Part | State |
 |---|---|
-| Menus, sound, films | Work on the Retroid Pocket Flip 2; on the OUYA the menus work, sound and films are still to be checked |
-| Import of the IPA | Works on the Retroid Pocket Flip 2, not tested on the OUYA yet |
-| Missions | Start and run; not all 30 are checked yet, and none of them systematically to the end |
+| Menus, sound, films | Work on the Retroid Pocket Flip 2 and the OUYA |
+| Import of the IPA | Works on the Retroid Pocket Flip 2 (50 seconds) and the OUYA (five and a half minutes) |
+| Missions | All 30 start and run on both devices; none of them has been checked systematically to the end |
 | Controller | Menus, moving, aiming, shooting and the other buttons work |
-| Touch | Works in the menus, not fully tested in combat |
-| 64-bit | The menus run, the missions are not tested yet. It keeps its own saves and can't read those of the 32-bit version |
+| Touch | Works in the menus; moving, aiming and shooting work, two fingers at the same time are not tested |
+| 64-bit | Import, films, menus and mission A-1 work, the other missions are not tested yet. It keeps its own saves and can't read those of the 32-bit version |
 | Achievements and leaderboards | Not available, they need Xbox Live |
 
 ### Speed
@@ -48,10 +48,10 @@ Measured at 720p with the 32-bit version:
 
 | Device | Main menu | Missions |
 |---|---|---|
-| OUYA (Android 4.1.2, Tegra 3) | 60 FPS | 33 to 40 FPS (mission A-2) |
+| OUYA (Android 4.1.2, Tegra 3) | 60 FPS | 32 FPS on average; slowest F-1 and F-2 with about 23, fastest B-2 with about 51 |
 | Retroid Pocket Flip 2 (Android 13) | 60 FPS | 60 FPS |
 
-Other devices have not been tested yet.
+Measured in the first 20 seconds or so of each mission. Other devices have not been tested yet.
 
 ## Requirements
 
@@ -85,6 +85,17 @@ The import happens only once. The IPA is not needed afterwards and can be remove
 | L1, R1 | L1, R1 | Previous, next |
 
 The buttons for the missions are shown in the game itself, in its settings under the controls.
+
+## Building
+
+You need the Android SDK (platform 36), NDK 23.2.8568313, CMake 3.22.1 and JDK 17 or newer. This NDK is the last one that
+supports Android 4.1.
+
+```
+./gradlew assembleDebug
+```
+
+The result is `app/build/outputs/apk/debug/app-debug.apk`. It contains no game files.
 
 ## Legal
 

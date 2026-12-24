@@ -1,0 +1,24 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.ast.halospartan'
+    compileSdkVersion 36
+    // NDK r23c is the last one that supports Android 4.1 / API 16 (the OUYA).
+    ndkVersion '23.2.8568313'
+    defaultConfig {
+        applicationId 'com.ast.halospartan'
+        minSdkVersion 16
+        targetSdkVersion 28
+        versionCode 1
+        versionName '0.0.1'
+        ndk { abiFilters 'armeabi-v7a', 'arm64-v8a' }
+        externalNativeBuild {
+            cmake { arguments '-DANDROID_STL=c++_shared', '-DCMAKE_BUILD_TYPE=RelWithDebInfo', '-DANDROID_ARM_NEON=TRUE' }
+        }
+    }
+    buildTypes {
+        debug { debuggable true }
+    }
+    externalNativeBuild { cmake { path file('src/main/cpp/CMakeLists.txt'); version '3.22.1' } }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
