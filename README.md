@@ -3,12 +3,15 @@
 Unofficial Android launcher for the iOS version of **Halo: Spartan Assault**. It loads the original game code from
 **your own IPA file** and replaces the Apple system functions with Android ones. The game is not emulated and not rebuilt.
 
+[![Release](https://img.shields.io/github/v/release/Andiweli/Halo-SpartanAssault-Android?label=release)](https://github.com/Andiweli/Halo-SpartanAssault-Android/releases/latest)
 ![OS](https://img.shields.io/badge/Android-4.1%2B-green)
 ![Architecture](https://img.shields.io/badge/architecture-32bit-orange)
 ![Controls](https://img.shields.io/badge/Controls-Gamepad%20%2F%20Touch-blueviolet)
 ![AI](https://img.shields.io/badge/AI-assisted%20coding-6e7781)
-![License](https://img.shields.io/badge/license-MIT-blue)
-[![Release](https://img.shields.io/github/v/release/Andiweli/Halo-SpartanAssault-Android?label=release)](https://github.com/Andiweli/Halo-SpartanAssault-Android/releases/latest)
+
+[![Join The Lair on Discord](https://img.shields.io/badge/Discord-The%20Lair-5865F2?logo=discord&logoColor=white)](https://discord.gg/AB3WVBqD5G)
+
+
 
 **[Download the latest version](https://github.com/Andiweli/Halo-SpartanAssault-Android/releases/latest)** (APK for Android and OUYA)
 
